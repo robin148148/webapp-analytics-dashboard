@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web-App &amp; GitHub Analytics Radar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-icon">WA</div>
+        <div>
+          <h1>Web-App &amp; GitHub Analytics Radar</h1>
+          <div class="brand-sub">
+            <span id="workerStatus" class="status-pill">
+              <span class="pulse-dot"></span> Đang kết nối Live Worker...
+            </span>
+            <span id="lastSyncText">GitHub sync: ...</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button class="btn" id="btnRefresh" title="Tải lại số liệu Live mới nhất">↻ Làm mới Live</button>
+        <button class="btn btn-primary" id="btnEmbed">+ Gắn vào Web-App mới</button>
+        <button class="btn" id="btnTheme" title="Đổi giao diện Sáng / Tối">☀ / ☾</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Account Filter -->
+    <div class="filter-strip">
+      <div class="pill-group" id="accountPills">
+        <button class="pill-btn active" data-account="all">Tất cả tài khoản</button>
+        <button class="pill-btn" data-account="robin148148">robin148148</button>
+        <button class="pill-btn" data-account="leememory292-crypto">leememory292-crypto</button>
+      </div>
+      <div class="panel-sub" id="historySpanNote">Lịch sử GitHub được lưu tích lũy vượt giới hạn 14 ngày</div>
+    </div>
+
+    <!-- KPI Cards -->
+    <section class="kpi-grid">
+      <div class="kpi-card emerald">
+        <div class="kpi-label">
+          <span>Truy cập Web-App (Live)</span>
+          <span class="badge badge-ok">Cloudflare D1</span>
+        </div>
+        <div class="kpi-value mono" id="kpiWebViews">0</div>
+        <div class="kpi-sub">
+          <span>Hôm nay: <strong class="mono" id="kpiWebToday">0</strong></span>
+          <span>Unique: <strong class="mono" id="kpiWebUniques">0</strong></span>
+        </div>
+      </div>
+
+      <div class="kpi-card sky">
+        <div class="kpi-label">
+          <span>GitHub Clones</span>
+          <span class="badge badge-robin">Tích lũy</span>
+        </div>
+        <div class="kpi-value mono" id="kpiClonesTotal">0</div>
+        <div class="kpi-sub">
+          <span>14 ngày: <strong class="mono" id="kpiClones14">0</strong></span>
+          <span>Unique 14d: <strong class="mono" id="kpiClonesUniques">0</strong></span>
+        </div>
+      </div>
+
+      <div class="kpi-card violet">
+        <div class="kpi-label">
+          <span>GitHub Repo Views</span>
+          <span class="badge badge-lee">Tích lũy</span>
+        </div>
+        <div class="kpi-value mono" id="kpiViewsTotal">0</div>
+        <div class="kpi-sub">
+          <span>14 ngày: <strong class="mono" id="kpiViews14">0</strong></span>
+          <span>Unique 14d: <strong class="mono" id="kpiViewsUniques">0</strong></span>
+        </div>
+      </div>
+
+      <div class="kpi-card amber">
+        <div class="kpi-label">
+          <span>Trạng thái Web-App</span>
+          <span class="badge badge-warn" id="kpiTrackerBadge">0 đã gắn</span>
+        </div>
+        <div class="kpi-value mono" id="kpiOnline">0 / 0</div>
+        <div class="kpi-sub">
+          <span>Repo công khai: <strong class="mono" id="kpiTotalRepos">0</strong></span>
+          <span>Stars: <strong class="mono" id="kpiStars">0</strong> · Forks: <strong class="mono" id="kpiForks">0</strong></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trend Chart -->
+    <section class="panel">
+      <div class="panel-header">
+        <div>
+          <div class="panel-title">Biểu đồ xu hướng theo ngày</div>
+          <div class="panel-sub">Chuyển đổi giữa lượt mở Web-App thực tế, lượt Clone và lượt Xem Repo GitHub</div>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap;">
+          <div class="pill-group" id="metricPills">
+            <button class="pill-btn active" data-metric="combined">Tổng hợp</button>
+            <button class="pill-btn" data-metric="web_views">Web-App Visits</button>
+            <button class="pill-btn" data-metric="clones">GitHub Clones</button>
+            <button class="pill-btn" data-metric="gh_views">GitHub Views</button>
+          </div>
+          <div class="pill-group" id="rangePills">
+            <button class="pill-btn" data-range="7">7d</button>
+            <button class="pill-btn active" data-range="14">14d</button>
+            <button class="pill-btn" data-range="30">30d</button>
+            <button class="pill-btn" data-range="all">Tất cả</button>
+          </div>
+        </div>
+      </div>
+      <div class="chart-wrap">
+        <canvas id="trendChart"></canvas>
+      </div>
+    </section>
+
+    <!-- Main Table -->
+    <section class="panel">
+      <div class="panel-header">
+        <div>
+          <div class="panel-title">Danh sách Web-App &amp; Repo Công Khai</div>
+          <div class="panel-sub">Bấm vào bất kỳ dòng nào để xem biểu đồ chi tiết, nguồn truy cập, thiết bị và mã gắn tracking</div>
+        </div>
+      </div>
+
+      <div class="table-controls">
+        <input type="search" id="searchInput" class="search-input" placeholder="Tìm tên web-app, repo hoặc mô tả..." />
+        <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+          <div class="pill-group" id="typePills">
+            <button class="pill-btn active" data-type="all">Tất cả</button>
+            <button class="pill-btn" data-type="live">Có Web-App</button>
+            <button class="pill-btn" data-type="tracked">Đã gắn Tracker</button>
+          </div>
+          <select id="sortSelect" class="select-input">
+            <option value="web_views">Sắp xếp: Web-App Visits cao nhất</option>
+            <option value="clones_all" selected>Sắp xếp: GitHub Clones cao nhất</option>
+            <option value="gh_views_all">Sắp xếp: GitHub Views cao nhất</option>
+            <option value="updated">Sắp xếp: Mới cập nhật</option>
+            <option value="name">Sắp xếp: Tên A → Z</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Web-App / Repository</th>
+              <th>Trạng thái</th>
+              <th class="num">Web-App Visits (Live)</th>
+              <th class="num">GitHub Clones</th>
+              <th class="num">GitHub Views</th>
+              <th class="num">★ / ⑂</th>
+              <th class="num">Mở nhanh</th>
+            </tr>
+          </thead>
+          <tbody id="repoTableBody">
+            <tr><td colspan="7" style="text-align:center; color:var(--text-muted); padding:28px;">Đang tải dữ liệu...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- External Sites (Netlify / Cloudflare / Vercel / Custom domains) -->
+    <section class="panel" id="externalSection" style="display:none;">
+      <div class="panel-header">
+        <div>
+          <div class="panel-title">Các Web-App trên nền tảng host khác (Netlify / Cloudflare / Vercel...)</div>
+          <div class="panel-sub">Tự động hiển thị ngay khi bạn dán 1 dòng script tracking vào bất kỳ trang web nào</div>
+        </div>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Site ID / Tên miền</th>
+              <th class="num">Tổng Visits</th>
+              <th class="num">Hôm nay</th>
+              <th class="num">Unique</th>
+              <th class="num">Quốc gia gần nhất</th>
+              <th class="num">Lần truy cập cuối</th>
+            </tr>
+          </thead>
+          <tbody id="externalTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- Detail Drawer -->
+  <div class="backdrop" id="detailBackdrop">
+    <aside class="drawer">
+      <div class="drawer-header">
+        <div>
+          <h2 id="drawerTitle" style="font-size:1.15rem;">Chi tiết Web-App</h2>
+          <div id="drawerSub" class="panel-sub" style="margin-top:4px;"></div>
+        </div>
+        <button class="btn" id="btnCloseDrawer">✕ Đóng</button>
+      </div>
+
+      <div id="drawerLinks" style="display:flex; gap:8px; flex-wrap:wrap;"></div>
+
+      <div class="drawer-grid">
+        <div class="mini-stat">
+          <div class="mini-stat-label">Web-App Visits (Live)</div>
+          <div class="mini-stat-val mono" style="color:var(--emerald)" id="dWebViews">0</div>
+          <div class="metric-sub" id="dWebSub">Hôm nay: 0 · Unique: 0</div>
+        </div>
+        <div class="mini-stat">
+          <div class="mini-stat-label">GitHub Clones</div>
+          <div class="mini-stat-val mono" style="color:var(--sky)" id="dClones">0</div>
+          <div class="metric-sub" id="dClonesSub">14d: 0 · Unique: 0</div>
+        </div>
+        <div class="mini-stat">
+          <div class="mini-stat-label">GitHub Views</div>
+          <div class="mini-stat-val mono" style="color:var(--violet)" id="dViews">0</div>
+          <div class="metric-sub" id="dViewsSub">14d: 0 · Unique: 0</div>
+        </div>
+      </div>
+
+      <div>
+        <div class="panel-title" style="font-size:0.9rem; margin-bottom:8px;">Biểu đồ hoạt động theo ngày</div>
+        <div style="height:210px; position:relative;">
+          <canvas id="drawerChart"></canvas>
+        </div>
+      </div>
+
+      <div class="dim-grid" id="drawerDims"></div>
+
+      <div>
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+          <div class="panel-title" style="font-size:0.88rem;">Mã gắn Tracking cho trang này</div>
+          <button class="btn" id="btnCopyDrawerSnippet">Sao chép</button>
+        </div>
+        <pre class="code-box mono" id="drawerSnippet"></pre>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Embed Modal -->
+  <div class="backdrop" id="embedBackdrop">
+    <aside class="drawer" style="width:min(540px,100vw);">
+      <div class="drawer-header">
+        <div>
+          <h2 style="font-size:1.15rem;">Gắn Tracking vào bất kỳ Web-App nào</h2>
+          <div class="panel-sub" style="margin-top:4px;">Hoạt động trên GitHub Pages, Netlify, Cloudflare Pages, Vercel, Hosting riêng...</div>
+        </div>
+        <button class="btn" id="btnCloseEmbed">✕ Đóng</button>
+      </div>
+
+      <div class="panel" style="margin-bottom:0; padding:14px;">
+        <label style="font-size:0.8rem; font-weight:600; display:block; margin-bottom:6px;">Tên định danh Web-App (tùy chọn):</label>
+        <input type="text" id="customSiteInput" class="search-input" style="max-width:100%; width:100%;" placeholder="VD: netlify/ten-du-an hoặc robin148148/ten-repo" />
+        <p class="panel-sub" style="margin-top:6px;">Nếu để trống, script sẽ tự lấy tên miền + đường dẫn của trang web.</p>
+      </div>
+
+      <div>
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+          <div class="panel-title" style="font-size:0.88rem;">Dán 1 dòng này vào trước thẻ &lt;/body&gt;</div>
+          <button class="btn btn-primary" id="btnCopyCustomSnippet">Sao chép mã</button>
+        </div>
+        <pre class="code-box mono" id="customSnippetPreview"></pre>
+      </div>
+
+      <div class="panel" style="margin-bottom:0; padding:14px; font-size:0.82rem; color:var(--text-muted);">
+        <strong style="color:var(--text); display:block; margin-bottom:6px;">Cách hoạt động:</strong>
+        • Dung lượng siêu nhẹ (~500 bytes), chạy bất đồng bộ (<code>defer</code>), không làm chậm trang.<br/>
+        • Không dùng Cookie, ẩn danh IP bằng mã băm SHA-256 theo ngày.<br/>
+        • Lưu trực tiếp vào Cloudflare D1 (miễn phí 100.000 lượt ghi/ngày) và hiển thị tức thì trên Dashboard này.
+      </div>
+    </aside>
+  </div>
+
+  <div class="toast" id="toast">Đã sao chép!</div>
+
+  <script src="app.js"></script>
+  <!-- Self-tracking for this dashboard -->
+  <script defer src="https://webapp-tracker.sunnyrobin148.workers.dev/t.js" data-site="robin148148/webapp-analytics-dashboard"></script>
+</body>
+</html>

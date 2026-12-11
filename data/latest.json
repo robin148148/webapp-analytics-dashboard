@@ -1,0 +1,2728 @@
+{
+  "generated_at": "2026-12-11T03:32:38.910824+00:00",
+  "worker_url": "https://webapp-tracker.sunnyrobin148.workers.dev",
+  "summary": {
+    "total_repos": 19,
+    "live_webapps": 17,
+    "online_webapps": 17,
+    "tracked_webapps": 0,
+    "total_stars": 0,
+    "total_forks": 0,
+    "views_14d": 43,
+    "views_uniques_14d": 7,
+    "clones_14d": 975,
+    "clones_uniques_14d": 558,
+    "views_all_time": 43,
+    "clones_all_time": 975
+  },
+  "accounts": {
+    "robin148148": {
+      "username": "robin148148",
+      "public_repos": 12,
+      "live_webapps": 11,
+      "online_webapps": 11,
+      "stars": 0,
+      "forks": 0,
+      "views_14d": 43,
+      "views_uniques_14d": 7,
+      "clones_14d": 686,
+      "clones_uniques_14d": 405,
+      "views_all_time": 43,
+      "clones_all_time": 686
+    },
+    "leememory292-crypto": {
+      "username": "leememory292-crypto",
+      "public_repos": 7,
+      "live_webapps": 6,
+      "online_webapps": 6,
+      "stars": 0,
+      "forks": 0,
+      "views_14d": 0,
+      "views_uniques_14d": 0,
+      "clones_14d": 289,
+      "clones_uniques_14d": 153,
+      "views_all_time": 0,
+      "clones_all_time": 289
+    }
+  },
+  "global_daily": [
+    {
+      "date": "2026-11-25",
+      "views": 0,
+      "views_uniques": 0,
+      "clones": 24,
+      "clones_uniques": 14
+    },
+    {
+      "date": "2026-11-26",
+      "views": 0,
+      "views_uniques": 0,
+      "clones": 23,
+      "clones_uniques": 16
+    },
+    {
+      "date": "2026-11-27",
+      "views": 2,
+      "views_uniques": 1,
+      "clones": 58,
+      "clones_uniques": 35
+    },
+    {
+      "date": "2026-11-28",
+      "views": 0,
+      "views_uniques": 0,
+      "clones": 75,
+      "clones_uniques": 45
+    },
+    {
+      "date": "2026-11-29",
+      "views": 15,
+      "views_uniques": 2,
+      "clones": 76,
+      "clones_uniques": 54
+    },
+    {
+      "date": "2026-11-30",
+      "views": 3,
+      "views_uniques": 1,
+      "clones": 39,
+      "clones_uniques": 25
+    },
+    {
+      "date": "2026-12-01",
+      "views": 0,
+      "views_uniques": 0,
+      "clones": 43,
+      "clones_uniques": 31
+    },
+    {
+      "date": "2026-12-02",
+      "views": 0,
+      "views_uniques": 0,
+      "clones": 29,
+      "clones_uniques": 23
+    },
+    {
+      "date": "2026-12-03",
+      "views": 22,
+      "views_uniques": 3,
+      "clones": 163,
+      "clones_uniques": 108
+    },
+    {
+      "date": "2026-12-04",
+      "views": 0,
+      "views_uniques": 0,
+      "clones": 212,
+      "clones_uniques": 152
+    },
+    {
+      "date": "2026-12-05",
+      "views": 0,
+      "views_uniques": 0,
+      "clones": 106,
+      "clones_uniques": 63
+    },
+    {
+      "date": "2026-12-06",
+      "views": 0,
+      "views_uniques": 0,
+      "clones": 59,
+      "clones_uniques": 36
+    },
+    {
+      "date": "2026-12-07",
+      "views": 0,
+      "views_uniques": 0,
+      "clones": 25,
+      "clones_uniques": 16
+    },
+    {
+      "date": "2026-12-08",
+      "views": 1,
+      "views_uniques": 1,
+      "clones": 43,
+      "clones_uniques": 25
+    },
+    {
+      "date": "2026-12-09",
+      "views": 0,
+      "views_uniques": 0,
+      "clones": 0,
+      "clones_uniques": 0
+    },
+    {
+      "date": "2026-12-10",
+      "views": 0,
+      "views_uniques": 0,
+      "clones": 0,
+      "clones_uniques": 0
+    },
+    {
+      "date": "2026-12-11",
+      "views": 0,
+      "views_uniques": 0,
+      "clones": 0,
+      "clones_uniques": 0
+    }
+  ],
+  "repos": [
+    {
+      "id": "robin148148/ai-video-radar",
+      "owner": "robin148148",
+      "name": "ai-video-radar",
+      "full_name": "robin148148/ai-video-radar",
+      "description": "AI Video Radar - YouTube AI Tips & Workflows (#claude #antigravity #chatgpt #codex #cowork)",
+      "repo_url": "https://github.com/robin148148/ai-video-radar",
+      "live_url": "https://robin148148.github.io/ai-video-radar/",
+      "has_pages": true,
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-11T03:20:18Z",
+      "updated_at": "2026-12-11T02:37:10Z",
+      "created_at": "2026-12-11T02:37:00Z",
+      "live_status": {
+        "online": true,
+        "status_code": 200,
+        "latency_ms": 599,
+        "has_tracker": false
+      },
+      "traffic": {
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 0,
+        "clones_uniques_14d": 0,
+        "views_all_time": 0,
+        "clones_all_time": 0,
+        "referrers": [],
+        "daily": [
+          {
+            "date": "2026-11-28",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-29",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-30",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-01",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-02",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-03",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-04",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-05",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-06",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-07",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-08",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-09",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-10",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-11",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "robin148148/bot-biencuatui",
+      "owner": "robin148148",
+      "name": "bot-biencuatui",
+      "full_name": "robin148148/bot-biencuatui",
+      "description": "",
+      "repo_url": "https://github.com/robin148148/bot-biencuatui",
+      "live_url": "",
+      "has_pages": false,
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-08T07:10:05Z",
+      "updated_at": "2026-12-08T07:10:05Z",
+      "created_at": "2026-12-08T07:10:03Z",
+      "live_status": {
+        "online": false,
+        "status_code": null,
+        "latency_ms": null,
+        "has_tracker": false
+      },
+      "traffic": {
+        "views_14d": 1,
+        "views_uniques_14d": 1,
+        "clones_14d": 0,
+        "clones_uniques_14d": 0,
+        "views_all_time": 1,
+        "clones_all_time": 0,
+        "referrers": [
+          {
+            "referrer": "github.com",
+            "count": 1,
+            "uniques": 1
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-11-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-26",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-27",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-28",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-29",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-30",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-01",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-02",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-03",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-04",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-05",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-06",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-07",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-08",
+            "views": 1,
+            "views_uniques": 1,
+            "clones": 0,
+            "clones_uniques": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "robin148148/camnang-dulich",
+      "owner": "robin148148",
+      "name": "camnang-dulich",
+      "full_name": "robin148148/camnang-dulich",
+      "description": "Cẩm Nang Du Lịch Việt Nam — Bản đồ GIS 4 vùng miền, thời tiết vi vùng theo Xã/Phường & cứu hộ 24/7",
+      "repo_url": "https://github.com/robin148148/camnang-dulich",
+      "live_url": "https://robin148148.github.io/camnang-dulich/",
+      "has_pages": true,
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-10T19:57:03Z",
+      "updated_at": "2026-12-03T07:20:41Z",
+      "created_at": "2026-12-03T07:07:51Z",
+      "live_status": {
+        "online": true,
+        "status_code": 200,
+        "latency_ms": 401,
+        "has_tracker": false
+      },
+      "traffic": {
+        "views_14d": 10,
+        "views_uniques_14d": 1,
+        "clones_14d": 126,
+        "clones_uniques_14d": 70,
+        "views_all_time": 10,
+        "clones_all_time": 126,
+        "referrers": [],
+        "daily": [
+          {
+            "date": "2026-11-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-26",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-27",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-28",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-29",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-30",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-01",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-02",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-03",
+            "views": 10,
+            "views_uniques": 1,
+            "clones": 31,
+            "clones_uniques": 20
+          },
+          {
+            "date": "2026-12-04",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 26,
+            "clones_uniques": 20
+          },
+          {
+            "date": "2026-12-05",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 24,
+            "clones_uniques": 14
+          },
+          {
+            "date": "2026-12-06",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 15,
+            "clones_uniques": 8
+          },
+          {
+            "date": "2026-12-07",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 2,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-12-08",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 28,
+            "clones_uniques": 16
+          }
+        ]
+      }
+    },
+    {
+      "id": "robin148148/tra-cuu-thu-tuc-nha-dat",
+      "owner": "robin148148",
+      "name": "tra-cuu-thu-tuc-nha-dat",
+      "full_name": "robin148148/tra-cuu-thu-tuc-nha-dat",
+      "description": "TRA CỨU THỦ TỤC NHÀ ĐẤT - Cổng Cẩm Nang Thủ Tục Đất Đai & Thừa Kế (Luật Đất đai 2024)",
+      "repo_url": "https://github.com/robin148148/tra-cuu-thu-tuc-nha-dat",
+      "live_url": "https://robin148148.github.io/tra-cuu-thu-tuc-nha-dat/",
+      "has_pages": true,
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-10T11:12:07Z",
+      "updated_at": "2026-12-03T03:19:15Z",
+      "created_at": "2026-11-05T01:46:59Z",
+      "live_status": {
+        "online": true,
+        "status_code": 200,
+        "latency_ms": 410,
+        "has_tracker": false
+      },
+      "traffic": {
+        "views_14d": 2,
+        "views_uniques_14d": 1,
+        "clones_14d": 108,
+        "clones_uniques_14d": 57,
+        "views_all_time": 2,
+        "clones_all_time": 108,
+        "referrers": [
+          {
+            "referrer": "github.com",
+            "count": 1,
+            "uniques": 1
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-11-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 3,
+            "clones_uniques": 2
+          },
+          {
+            "date": "2026-11-26",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 19,
+            "clones_uniques": 13
+          },
+          {
+            "date": "2026-11-27",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 5,
+            "clones_uniques": 3
+          },
+          {
+            "date": "2026-11-28",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 13,
+            "clones_uniques": 9
+          },
+          {
+            "date": "2026-11-29",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 10,
+            "clones_uniques": 6
+          },
+          {
+            "date": "2026-11-30",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 2,
+            "clones_uniques": 2
+          },
+          {
+            "date": "2026-12-01",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 3,
+            "clones_uniques": 3
+          },
+          {
+            "date": "2026-12-02",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 4,
+            "clones_uniques": 4
+          },
+          {
+            "date": "2026-12-03",
+            "views": 2,
+            "views_uniques": 1,
+            "clones": 8,
+            "clones_uniques": 4
+          },
+          {
+            "date": "2026-12-04",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 6,
+            "clones_uniques": 6
+          },
+          {
+            "date": "2026-12-05",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-12-06",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 25,
+            "clones_uniques": 16
+          },
+          {
+            "date": "2026-12-07",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 2,
+            "clones_uniques": 2
+          },
+          {
+            "date": "2026-12-08",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 7,
+            "clones_uniques": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "robin148148/thoitiet-daily",
+      "owner": "robin148148",
+      "name": "thoitiet-daily",
+      "full_name": "robin148148/thoitiet-daily",
+      "description": "Bản đồ Web GIS cảnh báo thời tiết cực đoan Việt Nam, đồng bộ Google Sheet & phát thanh truyền hình",
+      "repo_url": "https://github.com/robin148148/thoitiet-daily",
+      "live_url": "https://robin148148.github.io/thoitiet-daily/",
+      "has_pages": true,
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-09T07:39:12Z",
+      "updated_at": "2026-12-03T03:19:14Z",
+      "created_at": "2026-10-20T01:30:47Z",
+      "live_status": {
+        "online": true,
+        "status_code": 200,
+        "latency_ms": 392,
+        "has_tracker": false
+      },
+      "traffic": {
+        "views_14d": 10,
+        "views_uniques_14d": 1,
+        "clones_14d": 42,
+        "clones_uniques_14d": 26,
+        "views_all_time": 10,
+        "clones_all_time": 42,
+        "referrers": [
+          {
+            "referrer": "github.com",
+            "count": 2,
+            "uniques": 1
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-11-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-26",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-27",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-28",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-29",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-11-30",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-01",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-02",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-03",
+            "views": 10,
+            "views_uniques": 1,
+            "clones": 15,
+            "clones_uniques": 8
+          },
+          {
+            "date": "2026-12-04",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 25,
+            "clones_uniques": 17
+          },
+          {
+            "date": "2026-12-05",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-12-06",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-07",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-08",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "robin148148/news-portal",
+      "owner": "robin148148",
+      "name": "news-portal",
+      "full_name": "robin148148/news-portal",
+      "description": "Created and deployed with Antigravity",
+      "repo_url": "https://github.com/robin148148/news-portal",
+      "live_url": "https://robin148148.github.io/news-portal/",
+      "has_pages": true,
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-04T07:06:07Z",
+      "updated_at": "2026-12-03T03:19:12Z",
+      "created_at": "2026-10-26T09:22:17Z",
+      "live_status": {
+        "online": true,
+        "status_code": 200,
+        "latency_ms": 441,
+        "has_tracker": false
+      },
+      "traffic": {
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 43,
+        "clones_uniques_14d": 30,
+        "views_all_time": 0,
+        "clones_all_time": 43,
+        "referrers": [],
+        "daily": [
+          {
+            "date": "2026-11-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-26",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-27",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-28",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-29",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-11-30",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-12-01",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 2,
+            "clones_uniques": 2
+          },
+          {
+            "date": "2026-12-02",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-03",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 8,
+            "clones_uniques": 6
+          },
+          {
+            "date": "2026-12-04",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 29,
+            "clones_uniques": 19
+          },
+          {
+            "date": "2026-12-05",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 2,
+            "clones_uniques": 2
+          },
+          {
+            "date": "2026-12-06",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-07",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-08",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "robin148148/quanly-duongbo-gl",
+      "owner": "robin148148",
+      "name": "quanly-duongbo-gl",
+      "full_name": "robin148148/quanly-duongbo-gl",
+      "description": "Bản đồ quản lý hạ tầng đường bộ tỉnh Gia Lai (Web GIS tương tác)",
+      "repo_url": "https://github.com/robin148148/quanly-duongbo-gl",
+      "live_url": "https://robin148148.github.io/quanly-duongbo-gl/",
+      "has_pages": true,
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-03T02:54:11Z",
+      "updated_at": "2026-12-03T03:19:11Z",
+      "created_at": "2026-11-29T08:34:22Z",
+      "live_status": {
+        "online": true,
+        "status_code": 200,
+        "latency_ms": 643,
+        "has_tracker": false
+      },
+      "traffic": {
+        "views_14d": 9,
+        "views_uniques_14d": 1,
+        "clones_14d": 61,
+        "clones_uniques_14d": 47,
+        "views_all_time": 9,
+        "clones_all_time": 61,
+        "referrers": [
+          {
+            "referrer": "github.com",
+            "count": 2,
+            "uniques": 1
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-11-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-26",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-27",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-28",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-29",
+            "views": 6,
+            "views_uniques": 1,
+            "clones": 13,
+            "clones_uniques": 11
+          },
+          {
+            "date": "2026-11-30",
+            "views": 3,
+            "views_uniques": 1,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-12-01",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-12-02",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 2,
+            "clones_uniques": 2
+          },
+          {
+            "date": "2026-12-03",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 11,
+            "clones_uniques": 9
+          },
+          {
+            "date": "2026-12-04",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 30,
+            "clones_uniques": 22
+          },
+          {
+            "date": "2026-12-05",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 2,
+            "clones_uniques": 2
+          },
+          {
+            "date": "2026-12-06",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-12-07",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-08",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "robin148148/quanly-duongbo-gl-motion",
+      "owner": "robin148148",
+      "name": "quanly-duongbo-gl-motion",
+      "full_name": "robin148148/quanly-duongbo-gl-motion",
+      "description": "Gia Lai Road Motion Studio — Hoạt cảnh đồ họa bám tim đường bộ tỉnh Gia Lai (SXD)",
+      "repo_url": "https://github.com/robin148148/quanly-duongbo-gl-motion",
+      "live_url": "https://robin148148.github.io/quanly-duongbo-gl-motion/",
+      "has_pages": true,
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-03T02:54:13Z",
+      "updated_at": "2026-12-03T03:19:09Z",
+      "created_at": "2026-11-29T08:55:08Z",
+      "live_status": {
+        "online": true,
+        "status_code": 200,
+        "latency_ms": 470,
+        "has_tracker": false
+      },
+      "traffic": {
+        "views_14d": 9,
+        "views_uniques_14d": 1,
+        "clones_14d": 57,
+        "clones_uniques_14d": 43,
+        "views_all_time": 9,
+        "clones_all_time": 57,
+        "referrers": [
+          {
+            "referrer": "github.com",
+            "count": 1,
+            "uniques": 1
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-11-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-26",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-27",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-28",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-29",
+            "views": 9,
+            "views_uniques": 1,
+            "clones": 15,
+            "clones_uniques": 13
+          },
+          {
+            "date": "2026-11-30",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-12-01",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-02",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-12-03",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 13,
+            "clones_uniques": 10
+          },
+          {
+            "date": "2026-12-04",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 23,
+            "clones_uniques": 17
+          },
+          {
+            "date": "2026-12-05",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 2,
+            "clones_uniques": 2
+          },
+          {
+            "date": "2026-12-06",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-12-07",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-08",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "robin148148/tech-radar",
+      "owner": "robin148148",
+      "name": "tech-radar",
+      "full_name": "robin148148/tech-radar",
+      "description": "Tech Radar - Zero-Server GitHub Actions + Gemini AI + GitHub Pages",
+      "repo_url": "https://github.com/robin148148/tech-radar",
+      "live_url": "https://robin148148.github.io/tech-radar/",
+      "has_pages": true,
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-10T11:10:51Z",
+      "updated_at": "2026-12-03T03:19:08Z",
+      "created_at": "2026-11-27T01:03:14Z",
+      "live_status": {
+        "online": true,
+        "status_code": 200,
+        "latency_ms": 408,
+        "has_tracker": false
+      },
+      "traffic": {
+        "views_14d": 2,
+        "views_uniques_14d": 1,
+        "clones_14d": 242,
+        "clones_uniques_14d": 125,
+        "views_all_time": 2,
+        "clones_all_time": 242,
+        "referrers": [],
+        "daily": [
+          {
+            "date": "2026-11-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-26",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-27",
+            "views": 2,
+            "views_uniques": 1,
+            "clones": 43,
+            "clones_uniques": 28
+          },
+          {
+            "date": "2026-11-28",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 29,
+            "clones_uniques": 17
+          },
+          {
+            "date": "2026-11-29",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 18,
+            "clones_uniques": 12
+          },
+          {
+            "date": "2026-11-30",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 4,
+            "clones_uniques": 3
+          },
+          {
+            "date": "2026-12-01",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 32,
+            "clones_uniques": 20
+          },
+          {
+            "date": "2026-12-02",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 17,
+            "clones_uniques": 11
+          },
+          {
+            "date": "2026-12-03",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 31,
+            "clones_uniques": 16
+          },
+          {
+            "date": "2026-12-04",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 29,
+            "clones_uniques": 20
+          },
+          {
+            "date": "2026-12-05",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 30,
+            "clones_uniques": 15
+          },
+          {
+            "date": "2026-12-06",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 3,
+            "clones_uniques": 2
+          },
+          {
+            "date": "2026-12-07",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 2,
+            "clones_uniques": 2
+          },
+          {
+            "date": "2026-12-08",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 4,
+            "clones_uniques": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "robin148148/osm-road",
+      "owner": "robin148148",
+      "name": "OSM-Road",
+      "full_name": "robin148148/OSM-Road",
+      "description": "[Lưu trữ] Phiên bản thử nghiệm bản đồ đường bộ OSM — đã nâng cấp lên quanly-duongbo-gl",
+      "repo_url": "https://github.com/robin148148/OSM-Road",
+      "live_url": "https://robin148148.github.io/OSM-Road/",
+      "has_pages": true,
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-10-16T08:33:22Z",
+      "updated_at": "2026-12-03T02:55:40Z",
+      "created_at": "2026-10-16T08:32:55Z",
+      "live_status": {
+        "online": true,
+        "status_code": 200,
+        "latency_ms": 396,
+        "has_tracker": false
+      },
+      "traffic": {
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 3,
+        "clones_uniques_14d": 3,
+        "views_all_time": 0,
+        "clones_all_time": 3,
+        "referrers": [],
+        "daily": [
+          {
+            "date": "2026-11-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-26",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-27",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-28",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-29",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-30",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-01",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-12-02",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-03",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-12-04",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-12-05",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-06",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-07",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-08",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "robin148148/bando-motion-duongbogialai26",
+      "owner": "robin148148",
+      "name": "bando-motion-duongbogialai26",
+      "full_name": "robin148148/bando-motion-duongbogialai26",
+      "description": "[Lưu trữ] Phiên bản thử nghiệm BanDo-Motion Gia Lai — đã nâng cấp lên quanly-duongbo-gl-motion",
+      "repo_url": "https://github.com/robin148148/bando-motion-duongbogialai26",
+      "live_url": "https://robin148148.github.io/bando-motion-duongbogialai26/",
+      "has_pages": true,
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-10-16T03:04:23Z",
+      "updated_at": "2026-12-03T02:55:39Z",
+      "created_at": "2026-10-16T03:03:35Z",
+      "live_status": {
+        "online": true,
+        "status_code": 200,
+        "latency_ms": 541,
+        "has_tracker": false
+      },
+      "traffic": {
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 3,
+        "clones_uniques_14d": 3,
+        "views_all_time": 0,
+        "clones_all_time": 3,
+        "referrers": [],
+        "daily": [
+          {
+            "date": "2026-11-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-26",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-27",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-28",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-11-29",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-30",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-01",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-02",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-03",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-04",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 2,
+            "clones_uniques": 2
+          },
+          {
+            "date": "2026-12-05",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-06",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-07",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-08",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "robin148148/motion-map-duongbogialai",
+      "owner": "robin148148",
+      "name": "motion-map-duongbogialai",
+      "full_name": "robin148148/motion-map-duongbogialai",
+      "description": "[Lưu trữ] Phiên bản thử nghiệm bản đồ chuyển động đường bộ Gia Lai — đã nâng cấp lên quanly-duongbo-gl-motion",
+      "repo_url": "https://github.com/robin148148/motion-map-duongbogialai",
+      "live_url": "https://robin148148.github.io/motion-map-duongbogialai/",
+      "has_pages": true,
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-10-16T13:18:42Z",
+      "updated_at": "2026-12-03T02:55:37Z",
+      "created_at": "2026-10-16T13:17:59Z",
+      "live_status": {
+        "online": true,
+        "status_code": 200,
+        "latency_ms": 535,
+        "has_tracker": false
+      },
+      "traffic": {
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 1,
+        "clones_uniques_14d": 1,
+        "views_all_time": 0,
+        "clones_all_time": 1,
+        "referrers": [],
+        "daily": [
+          {
+            "date": "2026-11-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-26",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-27",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-28",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-29",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-11-30",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-01",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-02",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-03",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-04",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-05",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-06",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-07",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-08",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "leememory292-crypto/ban-do-du-lich-da-nang",
+      "owner": "leememory292-crypto",
+      "name": "ban-do-du-lich-da-nang",
+      "full_name": "leememory292-crypto/ban-do-du-lich-da-nang",
+      "description": "Bản đồ tra cứu nhanh du lịch Đà nẵng",
+      "repo_url": "https://github.com/leememory292-crypto/ban-do-du-lich-da-nang",
+      "live_url": "https://leememory292-crypto.github.io/ban-do-du-lich-da-nang/",
+      "has_pages": true,
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-10-10T02:03:30Z",
+      "updated_at": "2026-12-03T03:26:27Z",
+      "created_at": "2026-10-10T02:01:32Z",
+      "live_status": {
+        "online": true,
+        "status_code": 200,
+        "latency_ms": 463,
+        "has_tracker": false
+      },
+      "traffic": {
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 1,
+        "clones_uniques_14d": 1,
+        "views_all_time": 0,
+        "clones_all_time": 1,
+        "referrers": [],
+        "daily": [
+          {
+            "date": "2026-11-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-26",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-27",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-28",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-29",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-30",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-01",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-02",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-03",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-12-04",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-05",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-06",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-07",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-08",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "leememory292-crypto/ban-do-du-lich-viet-nam",
+      "owner": "leememory292-crypto",
+      "name": "ban-do-du-lich-viet-nam",
+      "full_name": "leememory292-crypto/ban-do-du-lich-viet-nam",
+      "description": "Bản đồ Tra cứu du lịch Việt nam",
+      "repo_url": "https://github.com/leememory292-crypto/ban-do-du-lich-viet-nam",
+      "live_url": "https://leememory292-crypto.github.io/ban-do-du-lich-viet-nam/",
+      "has_pages": true,
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-03T07:29:11Z",
+      "updated_at": "2026-12-03T03:26:25Z",
+      "created_at": "2026-10-11T02:02:48Z",
+      "live_status": {
+        "online": true,
+        "status_code": 200,
+        "latency_ms": 479,
+        "has_tracker": false
+      },
+      "traffic": {
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 36,
+        "clones_uniques_14d": 26,
+        "views_all_time": 0,
+        "clones_all_time": 36,
+        "referrers": [],
+        "daily": [
+          {
+            "date": "2026-11-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-26",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-27",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-28",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-11-29",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-30",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-01",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-12-02",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-03",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 13,
+            "clones_uniques": 10
+          },
+          {
+            "date": "2026-12-04",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 19,
+            "clones_uniques": 12
+          },
+          {
+            "date": "2026-12-05",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-12-06",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-07",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-08",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "leememory292-crypto/he-thong-quan-ly-duong-bo-gia-lai",
+      "owner": "leememory292-crypto",
+      "name": "he-thong-quan-ly-duong-bo-gia-lai",
+      "full_name": "leememory292-crypto/he-thong-quan-ly-duong-bo-gia-lai",
+      "description": "Hệ thống quản lý đường bộ - Tây Gia Lai - Công ty ĐBGL",
+      "repo_url": "https://github.com/leememory292-crypto/he-thong-quan-ly-duong-bo-gia-lai",
+      "live_url": "https://leememory292-crypto.github.io/he-thong-quan-ly-duong-bo-gia-lai/",
+      "has_pages": true,
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-10-12T03:32:45Z",
+      "updated_at": "2026-12-03T03:26:23Z",
+      "created_at": "2026-10-12T02:55:06Z",
+      "live_status": {
+        "online": true,
+        "status_code": 200,
+        "latency_ms": 443,
+        "has_tracker": false
+      },
+      "traffic": {
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 1,
+        "clones_uniques_14d": 1,
+        "views_all_time": 0,
+        "clones_all_time": 1,
+        "referrers": [],
+        "daily": [
+          {
+            "date": "2026-11-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-26",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-27",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-28",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-29",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-30",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-01",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-12-02",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-03",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-04",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-05",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-06",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-07",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-08",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "leememory292-crypto/he_thong_cao_toc_viet_nam",
+      "owner": "leememory292-crypto",
+      "name": "he_thong_cao_toc_viet_nam",
+      "full_name": "leememory292-crypto/he_thong_cao_toc_viet_nam",
+      "description": "Bản đồ tương tác hệ thống đường bộ cao tốc Việt Nam",
+      "repo_url": "https://github.com/leememory292-crypto/he_thong_cao_toc_viet_nam",
+      "live_url": "https://leememory292-crypto.github.io/he_thong_cao_toc_viet_nam/",
+      "has_pages": true,
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-03T03:26:29Z",
+      "updated_at": "2026-12-03T03:26:22Z",
+      "created_at": "2026-10-14T07:05:10Z",
+      "live_status": {
+        "online": true,
+        "status_code": 200,
+        "latency_ms": 432,
+        "has_tracker": false
+      },
+      "traffic": {
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 29,
+        "clones_uniques_14d": 20,
+        "views_all_time": 0,
+        "clones_all_time": 29,
+        "referrers": [],
+        "daily": [
+          {
+            "date": "2026-11-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-11-26",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-27",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-28",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-29",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-30",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-01",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-02",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-03",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 9,
+            "clones_uniques": 7
+          },
+          {
+            "date": "2026-12-04",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 13,
+            "clones_uniques": 8
+          },
+          {
+            "date": "2026-12-05",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 2,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-12-06",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-12-07",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 3,
+            "clones_uniques": 2
+          },
+          {
+            "date": "2026-12-08",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "leememory292-crypto/bando-motion-dbgl",
+      "owner": "leememory292-crypto",
+      "name": "bando-motion-dbgl",
+      "full_name": "leememory292-crypto/bando-motion-dbgl",
+      "description": "Bản đồ hoạt cảnh chuyển động tim tuyến đường bộ Gia Lai (BanDo-Motion)",
+      "repo_url": "https://github.com/leememory292-crypto/bando-motion-dbgl",
+      "live_url": "https://leememory292-crypto.github.io/bando-motion-dbgl/",
+      "has_pages": true,
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-03T03:26:31Z",
+      "updated_at": "2026-12-03T03:26:20Z",
+      "created_at": "2026-10-16T06:17:27Z",
+      "live_status": {
+        "online": true,
+        "status_code": 200,
+        "latency_ms": 451,
+        "has_tracker": false
+      },
+      "traffic": {
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 11,
+        "clones_uniques_14d": 9,
+        "views_all_time": 0,
+        "clones_all_time": 11,
+        "referrers": [],
+        "daily": [
+          {
+            "date": "2026-11-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-26",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-27",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-28",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-29",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-30",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-12-01",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-02",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-03",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 8,
+            "clones_uniques": 6
+          },
+          {
+            "date": "2026-12-04",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-12-05",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-12-06",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-07",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-08",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "leememory292-crypto/thoitietonline",
+      "owner": "leememory292-crypto",
+      "name": "ThoiTietonline",
+      "full_name": "leememory292-crypto/ThoiTietonline",
+      "description": "Bản đồ trực tuyến theo dõi và cảnh báo thời tiết Việt Nam",
+      "repo_url": "https://github.com/leememory292-crypto/ThoiTietonline",
+      "live_url": "https://leememory292-crypto.github.io/ThoiTietonline/",
+      "has_pages": true,
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-10-30T15:10:11Z",
+      "updated_at": "2026-12-03T03:26:18Z",
+      "created_at": "2026-10-18T01:07:21Z",
+      "live_status": {
+        "online": true,
+        "status_code": 200,
+        "latency_ms": 458,
+        "has_tracker": false
+      },
+      "traffic": {
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 3,
+        "clones_uniques_14d": 2,
+        "views_all_time": 0,
+        "clones_all_time": 3,
+        "referrers": [],
+        "daily": [
+          {
+            "date": "2026-11-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-26",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-11-27",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-28",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-29",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-30",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-01",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-02",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-03",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-04",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-05",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 2,
+            "clones_uniques": 1
+          },
+          {
+            "date": "2026-12-06",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-07",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-08",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "leememory292-crypto/gialai-tngt-radar",
+      "owner": "leememory292-crypto",
+      "name": "gialai-tngt-radar",
+      "full_name": "leememory292-crypto/gialai-tngt-radar",
+      "description": "Gia Lai TNGT Radar — Hệ thống tự động theo dõi, tổng hợp cảnh báo tai nạn giao thông tỉnh Gia Lai",
+      "repo_url": "https://github.com/leememory292-crypto/gialai-tngt-radar",
+      "live_url": "",
+      "has_pages": false,
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-10T15:01:50Z",
+      "updated_at": "2026-12-03T03:26:17Z",
+      "created_at": "2026-11-11T08:22:02Z",
+      "live_status": {
+        "online": false,
+        "status_code": null,
+        "latency_ms": null,
+        "has_tracker": false
+      },
+      "traffic": {
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 208,
+        "clones_uniques_14d": 94,
+        "views_all_time": 0,
+        "clones_all_time": 208,
+        "referrers": [],
+        "daily": [
+          {
+            "date": "2026-11-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 20,
+            "clones_uniques": 11
+          },
+          {
+            "date": "2026-11-26",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 3,
+            "clones_uniques": 2
+          },
+          {
+            "date": "2026-11-27",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 10,
+            "clones_uniques": 4
+          },
+          {
+            "date": "2026-11-28",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 31,
+            "clones_uniques": 17
+          },
+          {
+            "date": "2026-11-29",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 17,
+            "clones_uniques": 9
+          },
+          {
+            "date": "2026-11-30",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 29,
+            "clones_uniques": 16
+          },
+          {
+            "date": "2026-12-01",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 2,
+            "clones_uniques": 2
+          },
+          {
+            "date": "2026-12-02",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 5,
+            "clones_uniques": 5
+          },
+          {
+            "date": "2026-12-03",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 14,
+            "clones_uniques": 10
+          },
+          {
+            "date": "2026-12-04",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 8,
+            "clones_uniques": 7
+          },
+          {
+            "date": "2026-12-05",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 38,
+            "clones_uniques": 22
+          },
+          {
+            "date": "2026-12-06",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 13,
+            "clones_uniques": 7
+          },
+          {
+            "date": "2026-12-07",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 16,
+            "clones_uniques": 9
+          },
+          {
+            "date": "2026-12-08",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 2,
+            "clones_uniques": 1
+          }
+        ]
+      }
+    }
+  ]
+}
