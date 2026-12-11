@@ -81,7 +81,7 @@ def check_live_url(url: str, tracker_hint: str = "webapp-tracker"):
     try:
         with urllib.request.urlopen(req, timeout=10) as resp:
             latency = int((time.perf_counter() - t0) * 1000)
-            body = resp.read(150_000).decode("utf-8", errors="ignore")
+            body = resp.read(5_000_000).decode("utf-8", errors="ignore")
             has_tracker = (tracker_hint in body) or ("/t.js" in body)
             return {
                 "online": 200 <= resp.status < 400,
