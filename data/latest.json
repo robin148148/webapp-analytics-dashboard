@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T03:32:38.910824+00:00",
+  "generated_at": "2026-12-11T03:36:57.137739+00:00",
   "worker_url": "https://webapp-tracker.sunnyrobin148.workers.dev",
   "summary": {
-    "total_repos": 19,
-    "live_webapps": 17,
-    "online_webapps": 17,
-    "tracked_webapps": 0,
+    "total_repos": 20,
+    "live_webapps": 18,
+    "online_webapps": 18,
+    "tracked_webapps": 8,
     "total_stars": 0,
     "total_forks": 0,
     "views_14d": 43,
@@ -18,9 +18,9 @@
   "accounts": {
     "robin148148": {
       "username": "robin148148",
-      "public_repos": 12,
-      "live_webapps": 11,
-      "online_webapps": 11,
+      "public_repos": 13,
+      "live_webapps": 12,
+      "online_webapps": 12,
       "stars": 0,
       "forks": 0,
       "views_14d": 43,
@@ -168,6 +168,139 @@
   ],
   "repos": [
     {
+      "id": "robin148148/webapp-analytics-dashboard",
+      "owner": "robin148148",
+      "name": "webapp-analytics-dashboard",
+      "full_name": "robin148148/webapp-analytics-dashboard",
+      "description": "Auto-updating Analytics Dashboard for Web-Apps & GitHub Repos",
+      "repo_url": "https://github.com/robin148148/webapp-analytics-dashboard",
+      "live_url": "https://robin148148.github.io/webapp-analytics-dashboard/",
+      "has_pages": true,
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-11T03:36:45Z",
+      "updated_at": "2026-12-11T03:34:57Z",
+      "created_at": "2026-12-11T03:34:47Z",
+      "live_status": {
+        "online": true,
+        "status_code": 200,
+        "latency_ms": 269,
+        "has_tracker": true
+      },
+      "traffic": {
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 0,
+        "clones_uniques_14d": 0,
+        "views_all_time": 0,
+        "clones_all_time": 0,
+        "referrers": [],
+        "daily": [
+          {
+            "date": "2026-11-28",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-29",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-11-30",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-01",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-02",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-03",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-04",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-05",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-06",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-07",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-08",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-09",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-10",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-11",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          }
+        ]
+      }
+    },
+    {
       "id": "robin148148/ai-video-radar",
       "owner": "robin148148",
       "name": "ai-video-radar",
@@ -181,14 +314,14 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "pushed_at": "2026-12-11T03:20:18Z",
+      "pushed_at": "2026-12-11T03:35:36Z",
       "updated_at": "2026-12-11T02:37:10Z",
       "created_at": "2026-12-11T02:37:00Z",
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 599,
-        "has_tracker": false
+        "latency_ms": 122,
+        "has_tracker": true
       },
       "traffic": {
         "views_14d": 0,
@@ -459,7 +592,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 401,
+        "latency_ms": 156,
         "has_tracker": false
       },
       "traffic": {
@@ -586,13 +719,13 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "pushed_at": "2026-12-10T11:12:07Z",
+      "pushed_at": "2026-12-11T03:36:10Z",
       "updated_at": "2026-12-03T03:19:15Z",
       "created_at": "2026-11-05T01:46:59Z",
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 410,
+        "latency_ms": 109,
         "has_tracker": false
       },
       "traffic": {
@@ -725,14 +858,14 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "pushed_at": "2026-12-09T07:39:12Z",
+      "pushed_at": "2026-12-11T03:35:43Z",
       "updated_at": "2026-12-03T03:19:14Z",
       "created_at": "2026-10-20T01:30:47Z",
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 392,
-        "has_tracker": false
+        "latency_ms": 178,
+        "has_tracker": true
       },
       "traffic": {
         "views_14d": 10,
@@ -864,13 +997,13 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "pushed_at": "2026-12-04T07:06:07Z",
+      "pushed_at": "2026-12-11T03:35:47Z",
       "updated_at": "2026-12-03T03:19:12Z",
       "created_at": "2026-10-26T09:22:17Z",
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 441,
+        "latency_ms": 160,
         "has_tracker": false
       },
       "traffic": {
@@ -1003,7 +1136,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 643,
+        "latency_ms": 156,
         "has_tracker": false
       },
       "traffic": {
@@ -1136,13 +1269,13 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "pushed_at": "2026-12-03T02:54:13Z",
+      "pushed_at": "2026-12-11T03:35:52Z",
       "updated_at": "2026-12-03T03:19:09Z",
       "created_at": "2026-11-29T08:55:08Z",
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 470,
+        "latency_ms": 277,
         "has_tracker": false
       },
       "traffic": {
@@ -1275,14 +1408,14 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "pushed_at": "2026-12-10T11:10:51Z",
+      "pushed_at": "2026-12-11T03:35:55Z",
       "updated_at": "2026-12-03T03:19:08Z",
       "created_at": "2026-11-27T01:03:14Z",
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 408,
-        "has_tracker": false
+        "latency_ms": 153,
+        "has_tracker": true
       },
       "traffic": {
         "views_14d": 2,
@@ -1414,7 +1547,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 396,
+        "latency_ms": 134,
         "has_tracker": false
       },
       "traffic": {
@@ -1547,7 +1680,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 541,
+        "latency_ms": 126,
         "has_tracker": false
       },
       "traffic": {
@@ -1680,7 +1813,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 535,
+        "latency_ms": 146,
         "has_tracker": false
       },
       "traffic": {
@@ -1807,14 +1940,14 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "pushed_at": "2026-10-10T02:03:30Z",
-      "updated_at": "2026-12-03T03:26:27Z",
+      "pushed_at": "2026-12-11T03:36:08Z",
+      "updated_at": "2026-12-11T03:36:11Z",
       "created_at": "2026-10-10T02:01:32Z",
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 463,
-        "has_tracker": false
+        "latency_ms": 187,
+        "has_tracker": true
       },
       "traffic": {
         "views_14d": 0,
@@ -1940,14 +2073,14 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "pushed_at": "2026-12-03T07:29:11Z",
+      "pushed_at": "2026-12-11T03:36:10Z",
       "updated_at": "2026-12-03T03:26:25Z",
       "created_at": "2026-10-11T02:02:48Z",
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 479,
-        "has_tracker": false
+        "latency_ms": 129,
+        "has_tracker": true
       },
       "traffic": {
         "views_14d": 0,
@@ -2073,14 +2206,14 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "pushed_at": "2026-10-12T03:32:45Z",
+      "pushed_at": "2026-12-11T03:36:13Z",
       "updated_at": "2026-12-03T03:26:23Z",
       "created_at": "2026-10-12T02:55:06Z",
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 443,
-        "has_tracker": false
+        "latency_ms": 133,
+        "has_tracker": true
       },
       "traffic": {
         "views_14d": 0,
@@ -2206,14 +2339,14 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "pushed_at": "2026-12-03T03:26:29Z",
+      "pushed_at": "2026-12-11T03:36:16Z",
       "updated_at": "2026-12-03T03:26:22Z",
       "created_at": "2026-10-14T07:05:10Z",
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 432,
-        "has_tracker": false
+        "latency_ms": 105,
+        "has_tracker": true
       },
       "traffic": {
         "views_14d": 0,
@@ -2339,13 +2472,13 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "pushed_at": "2026-12-03T03:26:31Z",
+      "pushed_at": "2026-12-11T03:36:20Z",
       "updated_at": "2026-12-03T03:26:20Z",
       "created_at": "2026-10-16T06:17:27Z",
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 451,
+        "latency_ms": 133,
         "has_tracker": false
       },
       "traffic": {
@@ -2472,13 +2605,13 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "pushed_at": "2026-10-30T15:10:11Z",
+      "pushed_at": "2026-12-11T03:36:25Z",
       "updated_at": "2026-12-03T03:26:18Z",
       "created_at": "2026-10-18T01:07:21Z",
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 458,
+        "latency_ms": 104,
         "has_tracker": false
       },
       "traffic": {
