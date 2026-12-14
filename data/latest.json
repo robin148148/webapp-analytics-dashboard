@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T07:35:26.682084+00:00",
+  "generated_at": "2026-12-14T03:48:00.657320+00:00",
   "worker_url": "https://webapp-tracker.sunnyrobin148.workers.dev",
   "summary": {
-    "total_repos": 21,
+    "total_repos": 22,
     "live_webapps": 19,
     "online_webapps": 19,
     "tracked_webapps": 14,
@@ -18,7 +18,7 @@
   "accounts": {
     "robin148148": {
       "username": "robin148148",
-      "public_repos": 14,
+      "public_repos": 15,
       "live_webapps": 13,
       "online_webapps": 13,
       "stars": 0,
@@ -178,9 +178,149 @@
       "views_uniques": 0,
       "clones": 0,
       "clones_uniques": 0
+    },
+    {
+      "date": "2026-12-14",
+      "views": 0,
+      "views_uniques": 0,
+      "clones": 0,
+      "clones_uniques": 0
     }
   ],
   "repos": [
+    {
+      "id": "robin148148/civil-qto-mcp-vn",
+      "owner": "robin148148",
+      "name": "civil-qto-mcp-vn",
+      "full_name": "robin148148/civil-qto-mcp-vn",
+      "description": "May chu MCP boc tach khoi luong Ha tang - Giao thong (DXF/DWG/PDF) & kiem toan Du toan/Thanh toan (XLSX) - Phien ban Viet hoa chuan Viet Nam (VN-2000, TCVN, TT12/2021, Phu luc 03a ND 99/2021)",
+      "repo_url": "https://github.com/robin148148/civil-qto-mcp-vn",
+      "live_url": "",
+      "has_pages": false,
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-14T02:01:51Z",
+      "updated_at": "2026-12-14T01:45:03Z",
+      "created_at": "2026-12-14T01:44:52Z",
+      "live_status": {
+        "online": false,
+        "status_code": null,
+        "latency_ms": null,
+        "has_tracker": false
+      },
+      "traffic": {
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 0,
+        "clones_uniques_14d": 0,
+        "views_all_time": 0,
+        "clones_all_time": 0,
+        "referrers": [],
+        "daily": [
+          {
+            "date": "2026-12-01",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-02",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-03",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-04",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-05",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-06",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-07",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-08",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-09",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-10",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-11",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-12",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-13",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-14",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          }
+        ]
+      }
+    },
     {
       "id": "robin148148/dulich-phuyen",
       "owner": "robin148148",
@@ -201,7 +341,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 176,
+        "latency_ms": 85,
         "has_tracker": false
       },
       "traffic": {
@@ -317,6 +457,13 @@
             "views_uniques": 0,
             "clones": 0,
             "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-14",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
           }
         ]
       }
@@ -335,13 +482,13 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "pushed_at": "2026-12-12T14:51:17Z",
+      "pushed_at": "2026-12-13T07:35:44Z",
       "updated_at": "2026-12-11T03:34:57Z",
       "created_at": "2026-12-11T03:34:47Z",
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 115,
+        "latency_ms": 63,
         "has_tracker": true
       },
       "traffic": {
@@ -468,13 +615,13 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "pushed_at": "2026-12-12T12:27:40Z",
+      "pushed_at": "2026-12-13T10:12:43Z",
       "updated_at": "2026-12-11T02:37:10Z",
       "created_at": "2026-12-11T02:37:00Z",
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 138,
+        "latency_ms": 53,
         "has_tracker": true
       },
       "traffic": {
@@ -761,13 +908,13 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "pushed_at": "2026-12-12T19:54:18Z",
+      "pushed_at": "2026-12-13T19:19:51Z",
       "updated_at": "2026-12-03T07:20:41Z",
       "created_at": "2026-12-03T07:07:51Z",
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 178,
+        "latency_ms": 61,
         "has_tracker": true
       },
       "traffic": {
@@ -915,13 +1062,13 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "pushed_at": "2026-12-12T12:16:04Z",
+      "pushed_at": "2026-12-13T09:57:14Z",
       "updated_at": "2026-12-03T03:19:15Z",
       "created_at": "2026-11-05T01:46:59Z",
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 135,
+        "latency_ms": 54,
         "has_tracker": false
       },
       "traffic": {
@@ -1081,7 +1228,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 145,
+        "latency_ms": 372,
         "has_tracker": true
       },
       "traffic": {
@@ -1241,7 +1388,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 138,
+        "latency_ms": 111,
         "has_tracker": true
       },
       "traffic": {
@@ -1395,7 +1542,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 369,
+        "latency_ms": 89,
         "has_tracker": true
       },
       "traffic": {
@@ -1555,7 +1702,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 128,
+        "latency_ms": 63,
         "has_tracker": true
       },
       "traffic": {
@@ -1709,13 +1856,13 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "pushed_at": "2026-12-12T12:15:04Z",
+      "pushed_at": "2026-12-13T09:57:11Z",
       "updated_at": "2026-12-03T03:19:08Z",
       "created_at": "2026-11-27T01:03:14Z",
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 121,
+        "latency_ms": 59,
         "has_tracker": true
       },
       "traffic": {
@@ -1875,7 +2022,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 133,
+        "latency_ms": 58,
         "has_tracker": false
       },
       "traffic": {
@@ -2029,7 +2176,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 190,
+        "latency_ms": 57,
         "has_tracker": false
       },
       "traffic": {
@@ -2183,7 +2330,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 130,
+        "latency_ms": 70,
         "has_tracker": false
       },
       "traffic": {
@@ -2337,7 +2484,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 129,
+        "latency_ms": 71,
         "has_tracker": true
       },
       "traffic": {
@@ -2491,7 +2638,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 133,
+        "latency_ms": 62,
         "has_tracker": true
       },
       "traffic": {
@@ -2645,7 +2792,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 128,
+        "latency_ms": 66,
         "has_tracker": true
       },
       "traffic": {
@@ -2799,7 +2946,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 130,
+        "latency_ms": 56,
         "has_tracker": true
       },
       "traffic": {
@@ -2953,7 +3100,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 129,
+        "latency_ms": 68,
         "has_tracker": true
       },
       "traffic": {
@@ -3107,7 +3254,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 126,
+        "latency_ms": 65,
         "has_tracker": true
       },
       "traffic": {
@@ -3255,7 +3402,7 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "pushed_at": "2026-12-12T22:55:00Z",
+      "pushed_at": "2026-12-14T02:20:16Z",
       "updated_at": "2026-12-03T03:26:17Z",
       "created_at": "2026-11-11T08:22:02Z",
       "live_status": {
