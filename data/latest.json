@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24T06:08:48.077705+00:00",
+  "generated_at": "2026-12-24T13:55:43.509026+00:00",
   "worker_url": "https://webapp-tracker.sunnyrobin148.workers.dev",
   "summary": {
-    "total_repos": 22,
-    "live_webapps": 19,
-    "online_webapps": 19,
+    "total_repos": 23,
+    "live_webapps": 20,
+    "online_webapps": 20,
     "tracked_webapps": 14,
     "total_stars": 0,
     "total_forks": 0,
@@ -18,9 +18,9 @@
   "accounts": {
     "robin148148": {
       "username": "robin148148",
-      "public_repos": 15,
-      "live_webapps": 13,
-      "online_webapps": 13,
+      "public_repos": 16,
+      "live_webapps": 14,
+      "online_webapps": 14,
       "stars": 0,
       "forks": 0,
       "views_14d": 28,
@@ -248,9 +248,149 @@
       "views_uniques": 0,
       "clones": 0,
       "clones_uniques": 0
+    },
+    {
+      "date": "2026-12-24",
+      "views": 0,
+      "views_uniques": 0,
+      "clones": 0,
+      "clones_uniques": 0
     }
   ],
   "repos": [
+    {
+      "id": "robin148148/cay-canh-avatar-qa",
+      "owner": "robin148148",
+      "name": "cay-canh-avatar-qa",
+      "full_name": "robin148148/cay-canh-avatar-qa",
+      "description": "Hybrid Voice Avatar Lip-Sync Q&A (LiveKit + Gemini Live + Simli) — Chuyen gia Cham soc Cay canh AI",
+      "repo_url": "https://github.com/robin148148/cay-canh-avatar-qa",
+      "live_url": "https://robin148148.github.io/cay-canh-avatar-qa/",
+      "has_pages": true,
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-24T09:19:13Z",
+      "updated_at": "2026-12-24T08:34:24Z",
+      "created_at": "2026-12-24T08:34:14Z",
+      "live_status": {
+        "online": true,
+        "status_code": 200,
+        "latency_ms": 182,
+        "has_tracker": false
+      },
+      "traffic": {
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 0,
+        "clones_uniques_14d": 0,
+        "views_all_time": 0,
+        "clones_all_time": 0,
+        "referrers": [],
+        "daily": [
+          {
+            "date": "2026-12-11",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-12",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-13",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-14",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-15",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-16",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-17",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-18",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-19",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-20",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-21",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-22",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-23",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-24",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
+          }
+        ]
+      }
+    },
     {
       "id": "robin148148/civil-qto-mcp-vn",
       "owner": "robin148148",
@@ -471,7 +611,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 49,
+        "latency_ms": 133,
         "has_tracker": false
       },
       "traffic": {
@@ -668,13 +808,13 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "pushed_at": "2026-12-23T22:58:57Z",
+      "pushed_at": "2026-12-24T06:09:05Z",
       "updated_at": "2026-12-11T03:34:57Z",
       "created_at": "2026-12-11T03:34:47Z",
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 95,
+        "latency_ms": 111,
         "has_tracker": true
       },
       "traffic": {
@@ -884,7 +1024,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 157,
+        "latency_ms": 234,
         "has_tracker": true
       },
       "traffic": {
@@ -1318,13 +1458,13 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "pushed_at": "2026-12-24T02:52:37Z",
+      "pushed_at": "2026-12-24T11:46:26Z",
       "updated_at": "2026-12-03T07:20:41Z",
       "created_at": "2026-12-03T07:07:51Z",
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 66,
+        "latency_ms": 150,
         "has_tracker": true
       },
       "traffic": {
@@ -1561,7 +1701,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 74,
+        "latency_ms": 131,
         "has_tracker": false
       },
       "traffic": {
@@ -1792,7 +1932,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 50,
+        "latency_ms": 126,
         "has_tracker": true
       },
       "traffic": {
@@ -2023,7 +2163,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 148,
+        "latency_ms": 141,
         "has_tracker": true
       },
       "traffic": {
@@ -2261,7 +2401,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 89,
+        "latency_ms": 183,
         "has_tracker": true
       },
       "traffic": {
@@ -2492,7 +2632,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 62,
+        "latency_ms": 139,
         "has_tracker": true
       },
       "traffic": {
@@ -2729,7 +2869,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 61,
+        "latency_ms": 137,
         "has_tracker": true
       },
       "traffic": {
@@ -2966,7 +3106,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 49,
+        "latency_ms": 110,
         "has_tracker": false
       },
       "traffic": {
@@ -3197,7 +3337,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 62,
+        "latency_ms": 147,
         "has_tracker": false
       },
       "traffic": {
@@ -3428,7 +3568,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 66,
+        "latency_ms": 127,
         "has_tracker": false
       },
       "traffic": {
@@ -3659,7 +3799,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 59,
+        "latency_ms": 138,
         "has_tracker": true
       },
       "traffic": {
@@ -3890,7 +4030,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 43,
+        "latency_ms": 376,
         "has_tracker": true
       },
       "traffic": {
@@ -4121,7 +4261,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 76,
+        "latency_ms": 141,
         "has_tracker": true
       },
       "traffic": {
@@ -4352,7 +4492,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 63,
+        "latency_ms": 262,
         "has_tracker": true
       },
       "traffic": {
@@ -4583,7 +4723,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 53,
+        "latency_ms": 184,
         "has_tracker": true
       },
       "traffic": {
@@ -4814,7 +4954,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 170,
+        "latency_ms": 119,
         "has_tracker": true
       },
       "traffic": {
@@ -5039,7 +5179,7 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "pushed_at": "2026-12-24T03:00:33Z",
+      "pushed_at": "2026-12-24T10:05:25Z",
       "updated_at": "2026-12-03T03:26:17Z",
       "created_at": "2026-11-11T08:22:02Z",
       "live_status": {
