@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:55:36.108559+00:00",
+  "generated_at": "2026-12-26T13:07:38.557149+00:00",
   "worker_url": "https://webapp-tracker.sunnyrobin148.workers.dev",
   "summary": {
     "total_repos": 23,
@@ -8,12 +8,12 @@
     "tracked_webapps": 14,
     "total_stars": 0,
     "total_forks": 0,
-    "views_14d": 35,
-    "views_uniques_14d": 23,
-    "clones_14d": 1923,
-    "clones_uniques_14d": 956,
-    "views_all_time": 77,
-    "clones_all_time": 3103
+    "views_14d": 34,
+    "views_uniques_14d": 22,
+    "clones_14d": 1799,
+    "clones_uniques_14d": 884,
+    "views_all_time": 80,
+    "clones_all_time": 3247
   },
   "accounts": {
     "robin148148": {
@@ -23,12 +23,12 @@
       "online_webapps": 14,
       "stars": 0,
       "forks": 0,
-      "views_14d": 35,
-      "views_uniques_14d": 23,
-      "clones_14d": 1505,
-      "clones_uniques_14d": 748,
-      "views_all_time": 77,
-      "clones_all_time": 2327
+      "views_14d": 34,
+      "views_uniques_14d": 22,
+      "clones_14d": 1378,
+      "clones_uniques_14d": 685,
+      "views_all_time": 80,
+      "clones_all_time": 2437
     },
     "leememory292-crypto": {
       "username": "leememory292-crypto",
@@ -39,10 +39,10 @@
       "forks": 0,
       "views_14d": 0,
       "views_uniques_14d": 0,
-      "clones_14d": 418,
-      "clones_uniques_14d": 208,
+      "clones_14d": 421,
+      "clones_uniques_14d": 199,
       "views_all_time": 0,
-      "clones_all_time": 776
+      "clones_all_time": 810
     }
   },
   "global_daily": [
@@ -258,10 +258,10 @@
     },
     {
       "date": "2026-12-25",
-      "views": 0,
-      "views_uniques": 0,
-      "clones": 8,
-      "clones_uniques": 8
+      "views": 3,
+      "views_uniques": 2,
+      "clones": 152,
+      "clones_uniques": 95
     }
   ],
   "repos": [
@@ -285,16 +285,16 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 141,
+        "latency_ms": 117,
         "has_tracker": false
       },
       "traffic": {
-        "views_14d": 5,
-        "views_uniques_14d": 2,
-        "clones_14d": 38,
-        "clones_uniques_14d": 24,
-        "views_all_time": 5,
-        "clones_all_time": 38,
+        "views_14d": 6,
+        "views_uniques_14d": 3,
+        "clones_14d": 58,
+        "clones_uniques_14d": 37,
+        "views_all_time": 6,
+        "clones_all_time": 58,
         "referrers": [],
         "daily": [
           {
@@ -397,10 +397,10 @@
           },
           {
             "date": "2026-12-25",
-            "views": 0,
-            "views_uniques": 0,
-            "clones": 0,
-            "clones_uniques": 0
+            "views": 1,
+            "views_uniques": 1,
+            "clones": 20,
+            "clones_uniques": 14
           }
         ]
       }
@@ -431,10 +431,10 @@
       "traffic": {
         "views_14d": 11,
         "views_uniques_14d": 8,
-        "clones_14d": 115,
-        "clones_uniques_14d": 79,
+        "clones_14d": 128,
+        "clones_uniques_14d": 84,
         "views_all_time": 11,
-        "clones_all_time": 115,
+        "clones_all_time": 128,
         "referrers": [
           {
             "referrer": "github.com",
@@ -620,6 +620,13 @@
             "views_uniques": 1,
             "clones": 17,
             "clones_uniques": 12
+          },
+          {
+            "date": "2026-12-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 13,
+            "clones_uniques": 6
           }
         ]
       }
@@ -644,16 +651,16 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 187,
+        "latency_ms": 102,
         "has_tracker": false
       },
       "traffic": {
         "views_14d": 3,
         "views_uniques_14d": 2,
-        "clones_14d": 132,
-        "clones_uniques_14d": 78,
+        "clones_14d": 151,
+        "clones_uniques_14d": 90,
         "views_all_time": 3,
-        "clones_all_time": 132,
+        "clones_all_time": 151,
         "referrers": [],
         "daily": [
           {
@@ -837,6 +844,13 @@
             "views_uniques": 0,
             "clones": 0,
             "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 19,
+            "clones_uniques": 14
           }
         ]
       }
@@ -855,22 +869,22 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "pushed_at": "2026-12-25T22:58:08Z",
+      "pushed_at": "2026-12-26T05:55:59Z",
       "updated_at": "2026-12-11T03:34:57Z",
       "created_at": "2026-12-11T03:34:47Z",
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 186,
+        "latency_ms": 57,
         "has_tracker": true
       },
       "traffic": {
         "views_14d": 0,
         "views_uniques_14d": 0,
-        "clones_14d": 342,
-        "clones_uniques_14d": 126,
+        "clones_14d": 288,
+        "clones_uniques_14d": 94,
         "views_all_time": 0,
-        "clones_all_time": 342,
+        "clones_all_time": 351,
         "referrers": [],
         "daily": [
           {
@@ -1061,6 +1075,13 @@
             "views_uniques": 0,
             "clones": 23,
             "clones_uniques": 12
+          },
+          {
+            "date": "2026-12-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 9,
+            "clones_uniques": 3
           }
         ]
       }
@@ -1085,16 +1106,16 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 223,
+        "latency_ms": 164,
         "has_tracker": true
       },
       "traffic": {
-        "views_14d": 3,
-        "views_uniques_14d": 2,
-        "clones_14d": 241,
-        "clones_uniques_14d": 111,
+        "views_14d": 0,
+        "views_uniques_14d": 0,
+        "clones_14d": 149,
+        "clones_uniques_14d": 65,
         "views_all_time": 3,
-        "clones_all_time": 241,
+        "clones_all_time": 250,
         "referrers": [],
         "daily": [
           {
@@ -1281,6 +1302,13 @@
           },
           {
             "date": "2026-12-24",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 9,
+            "clones_uniques": 5
+          },
+          {
+            "date": "2026-12-25",
             "views": 0,
             "views_uniques": 0,
             "clones": 9,
@@ -1533,27 +1561,27 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "pushed_at": "2026-12-26T02:31:28Z",
+      "pushed_at": "2026-12-26T11:10:02Z",
       "updated_at": "2026-12-03T07:20:41Z",
       "created_at": "2026-12-03T07:07:51Z",
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 133,
+        "latency_ms": 49,
         "has_tracker": true
       },
       "traffic": {
-        "views_14d": 1,
-        "views_uniques_14d": 1,
-        "clones_14d": 202,
-        "clones_uniques_14d": 79,
-        "views_all_time": 11,
-        "clones_all_time": 356,
+        "views_14d": 3,
+        "views_uniques_14d": 2,
+        "clones_14d": 193,
+        "clones_uniques_14d": 76,
+        "views_all_time": 13,
+        "clones_all_time": 367,
         "referrers": [
           {
             "referrer": "github.com",
-            "count": 1,
-            "uniques": 1
+            "count": 3,
+            "uniques": 2
           }
         ],
         "daily": [
@@ -1766,6 +1794,13 @@
             "views_uniques": 0,
             "clones": 2,
             "clones_uniques": 1
+          },
+          {
+            "date": "2026-12-25",
+            "views": 2,
+            "views_uniques": 1,
+            "clones": 11,
+            "clones_uniques": 8
           }
         ]
       }
@@ -1790,16 +1825,16 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 138,
+        "latency_ms": 120,
         "has_tracker": false
       },
       "traffic": {
         "views_14d": 1,
         "views_uniques_14d": 1,
-        "clones_14d": 162,
-        "clones_uniques_14d": 81,
+        "clones_14d": 135,
+        "clones_uniques_14d": 69,
         "views_all_time": 3,
-        "clones_all_time": 276,
+        "clones_all_time": 280,
         "referrers": [],
         "daily": [
           {
@@ -2011,6 +2046,13 @@
             "views_uniques": 1,
             "clones": 6,
             "clones_uniques": 5
+          },
+          {
+            "date": "2026-12-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 4,
+            "clones_uniques": 4
           }
         ]
       }
@@ -2035,7 +2077,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 127,
+        "latency_ms": 70,
         "has_tracker": true
       },
       "traffic": {
@@ -2287,7 +2329,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 135,
+        "latency_ms": 59,
         "has_tracker": true
       },
       "traffic": {
@@ -2539,14 +2581,14 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 182,
+        "latency_ms": 92,
         "has_tracker": true
       },
       "traffic": {
         "views_14d": 0,
         "views_uniques_14d": 0,
-        "clones_14d": 32,
-        "clones_uniques_14d": 25,
+        "clones_14d": 28,
+        "clones_uniques_14d": 22,
         "views_all_time": 9,
         "clones_all_time": 99,
         "referrers": [],
@@ -2760,6 +2802,13 @@
             "views_uniques": 0,
             "clones": 0,
             "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
           }
         ]
       }
@@ -2784,14 +2833,14 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 156,
+        "latency_ms": 65,
         "has_tracker": true
       },
       "traffic": {
         "views_14d": 3,
         "views_uniques_14d": 2,
-        "clones_14d": 13,
-        "clones_uniques_14d": 13,
+        "clones_14d": 11,
+        "clones_uniques_14d": 11,
         "views_all_time": 12,
         "clones_all_time": 79,
         "referrers": [
@@ -3011,6 +3060,13 @@
             "views_uniques": 0,
             "clones": 0,
             "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
           }
         ]
       }
@@ -3035,23 +3091,17 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 128,
+        "latency_ms": 54,
         "has_tracker": true
       },
       "traffic": {
-        "views_14d": 2,
-        "views_uniques_14d": 2,
-        "clones_14d": 166,
-        "clones_uniques_14d": 76,
+        "views_14d": 1,
+        "views_uniques_14d": 1,
+        "clones_14d": 175,
+        "clones_uniques_14d": 81,
         "views_all_time": 4,
-        "clones_all_time": 423,
-        "referrers": [
-          {
-            "referrer": "robin148148.github.io",
-            "count": 1,
-            "uniques": 1
-          }
-        ],
+        "clones_all_time": 447,
+        "referrers": [],
         "daily": [
           {
             "date": "2026-11-25",
@@ -3262,6 +3312,13 @@
             "views_uniques": 0,
             "clones": 7,
             "clones_uniques": 4
+          },
+          {
+            "date": "2026-12-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 24,
+            "clones_uniques": 14
           }
         ]
       }
@@ -3286,7 +3343,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 117,
+        "latency_ms": 52,
         "has_tracker": false
       },
       "traffic": {
@@ -3507,6 +3564,13 @@
             "views_uniques": 0,
             "clones": 0,
             "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
           }
         ]
       }
@@ -3531,7 +3595,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 133,
+        "latency_ms": 1028,
         "has_tracker": false
       },
       "traffic": {
@@ -3783,7 +3847,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 243,
+        "latency_ms": 63,
         "has_tracker": false
       },
       "traffic": {
@@ -3792,7 +3856,7 @@
         "clones_14d": 7,
         "clones_uniques_14d": 7,
         "views_all_time": 0,
-        "clones_all_time": 8,
+        "clones_all_time": 9,
         "referrers": [],
         "daily": [
           {
@@ -4004,6 +4068,13 @@
             "views_uniques": 0,
             "clones": 0,
             "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
           }
         ]
       }
@@ -4028,16 +4099,16 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 132,
+        "latency_ms": 54,
         "has_tracker": true
       },
       "traffic": {
         "views_14d": 0,
         "views_uniques_14d": 0,
-        "clones_14d": 33,
-        "clones_uniques_14d": 25,
+        "clones_14d": 22,
+        "clones_uniques_14d": 16,
         "views_all_time": 0,
-        "clones_all_time": 34,
+        "clones_all_time": 35,
         "referrers": [],
         "daily": [
           {
@@ -4249,6 +4320,13 @@
             "views_uniques": 0,
             "clones": 0,
             "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 1,
+            "clones_uniques": 1
           }
         ]
       }
@@ -4273,7 +4351,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 1173,
+        "latency_ms": 45,
         "has_tracker": true
       },
       "traffic": {
@@ -4525,7 +4603,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 137,
+        "latency_ms": 53,
         "has_tracker": true
       },
       "traffic": {
@@ -4777,7 +4855,7 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 131,
+        "latency_ms": 61,
         "has_tracker": true
       },
       "traffic": {
@@ -5029,14 +5107,14 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 124,
+        "latency_ms": 67,
         "has_tracker": true
       },
       "traffic": {
         "views_14d": 0,
         "views_uniques_14d": 0,
-        "clones_14d": 8,
-        "clones_uniques_14d": 8,
+        "clones_14d": 7,
+        "clones_uniques_14d": 7,
         "views_all_time": 0,
         "clones_all_time": 19,
         "referrers": [],
@@ -5250,6 +5328,13 @@
             "views_uniques": 0,
             "clones": 2,
             "clones_uniques": 2
+          },
+          {
+            "date": "2026-12-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 0,
+            "clones_uniques": 0
           }
         ]
       }
@@ -5274,16 +5359,16 @@
       "live_status": {
         "online": true,
         "status_code": 200,
-        "latency_ms": 146,
+        "latency_ms": 48,
         "has_tracker": true
       },
       "traffic": {
         "views_14d": 0,
         "views_uniques_14d": 0,
-        "clones_14d": 25,
-        "clones_uniques_14d": 18,
+        "clones_14d": 12,
+        "clones_uniques_14d": 11,
         "views_all_time": 0,
-        "clones_all_time": 30,
+        "clones_all_time": 32,
         "referrers": [],
         "daily": [
           {
@@ -5495,6 +5580,13 @@
             "views_uniques": 0,
             "clones": 0,
             "clones_uniques": 0
+          },
+          {
+            "date": "2026-12-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 2,
+            "clones_uniques": 2
           }
         ]
       }
@@ -5513,7 +5605,7 @@
       "forks": 0,
       "watchers": 0,
       "open_issues": 0,
-      "pushed_at": "2026-12-26T02:45:08Z",
+      "pushed_at": "2026-12-26T09:24:43Z",
       "updated_at": "2026-12-03T03:26:17Z",
       "created_at": "2026-11-11T08:22:02Z",
       "live_status": {
@@ -5525,10 +5617,10 @@
       "traffic": {
         "views_14d": 0,
         "views_uniques_14d": 0,
-        "clones_14d": 297,
-        "clones_uniques_14d": 109,
+        "clones_14d": 325,
+        "clones_uniques_14d": 117,
         "views_all_time": 0,
-        "clones_all_time": 549,
+        "clones_all_time": 580,
         "referrers": [],
         "daily": [
           {
@@ -5740,6 +5832,13 @@
             "views_uniques": 0,
             "clones": 19,
             "clones_uniques": 10
+          },
+          {
+            "date": "2026-12-25",
+            "views": 0,
+            "views_uniques": 0,
+            "clones": 31,
+            "clones_uniques": 15
           }
         ]
       }
